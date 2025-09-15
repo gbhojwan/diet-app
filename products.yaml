@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=productSchema.yml
+---
+- name: Aloo Paratha
+  keyIngredient: Aloo
+- name: Beetroot Thepla
+  keyIngredient: Beetroot
+- name: Loki Paratha
+  keyIngredient: Loki
+- name: Mooli Paratha
+  keyIngredient: Mooli
+- name: Bhindi Fry
+  keyIngredient: Bhindi
+- name: Moong
+  keyIngredient: Moong
+- name: Choni Phulka
+  keyIngredient: Choni
+- name: Tomato Bhindi
+  keyIngredient: Bhindi
+- name: Bhindi Aloo
+  keyIngredient: Bhindi
+- name: Bhugiyal Moong Dal
+  keyIngredient: Moong Dal
+- name: Bhugiyal Aloo
+  keyIngredient: Aloo
+- name: Gvaar Aloo
+  keyIngredient: Gvaar
+- name: TACO
+  keyIngredient: Cheese
+- name: Cheese Corn Tikki
+  keyIngredient: Corn
+- name: Gobi Aloo Matar
+  keyIngredient: Gobi
+- name: Fried Gobi
+  keyIngredient: Gobi
+- name: Mix Veg
+  keyIngredient: Aloo
+- name: Methi Thepla
+  keyIngredient: Methi
+- name: Vagaari Idli
+  keyIngredient: Idli Batter
+- name: Puri
+  keyIngredient: Wheat Flour
+- name: Black Chana
+  keyIngredient: Black Chana
+- name: Uttapam
+  keyIngredient: Idli Batter
+- name: Beans Aaloo
+  keyIngredient: Beans
+- name: Tindori Aaloo
+  keyIngredient: Tindori
+- name: Gajar Matar
+  keyIngredient: Gajar
+- name: Methi Aloo
+  keyIngredient: Methi
+- name: Matar Paratha
+  keyIngredient: Matar
+- name: Appe
+  keyIngredient: Idli Batter
+- name: Daliya
+  keyIngredient: Daliya
+- name: Poha
+  keyIngredient: Poha
+- name: Curd Rice
+  keyIngredient: Rice
+- name: Tomato Chutney
+  keyIngredient: Tomato
+- name: Dhokla
+  keyIngredient: Gram Flour
+- name: Moong Dal
+  keyIngredient: Moong Dal
+- name: Sayo Saag
+  keyIngredient: Dhaniya
+- name: Daas
+  keyIngredient: Onion
+- name: Daag
+  keyIngredient: Onion
+- name: Saave Rice
+  keyIngredient: Rice
+- name: Koki
+  keyIngredient: Wheat Flour
+- name: Tamate Batate
+  keyIngredient: Tomato
+- name: Thum Ras
+  keyIngredient: Besan
+- name: Sayal Fulka
+  keyIngredient: Dhaniya
+- name: Sayal Bread
+  keyIngredient: Dhaniya
+- name: Green Sandwich
+  keyIngredient: Dhaniya
+- name: Daag me Chana Dal
+  keyIngredient: Chana Dal
+- name: Dal Fry Jeera Rice
+  keyIngredient: Tur Daal
+- name: Paneer Bhurji
+  keyIngredient: Paneer
+- name: Veg Biryani
+  keyIngredient: Rice
+- name: Maira
+  keyIngredient: Maira
+- name: Corn Salad
+  keyIngredient: Corn
+- name: Sprouts
+  keyIngredient: Sprouts
+- name: Pani Puri
+  keyIngredient: Pudina
+- name: Tur Daal
+  keyIngredient: Tur Daal
+- name: Pav Bhaji
+  keyIngredient: Mixed Vegetables
+- name: Palak Daal
+  keyIngredient: Palak
+- name: Sindhi Kadhi
+  keyIngredient: Besan
+- name: Tomato Kadhi
+  keyIngredient: Besan
+- name: Suji Uttapam
+  keyIngredient: Suji
+- name: Turi Daal
+  keyIngredient: Turi
+- name: Paneer Matar
+  keyIngredient: Paneer
+- name: Paneer Butter Masala
+  keyIngredient: Paneer
+- name: Lemon Rice
+  keyIngredient: Rice
+- name: Pasta
+  keyIngredient: Pasta
+- name: Pakode
+  keyIngredient: Besan
+- name: Dahi ki kadhi
+  keyIngredient: Besan
+- name: Gathiye ki bhaji
+  keyIngredient: Besan
+- name: Palak Paneer
+  keyIngredient: Palak
+- name: Misal Paav
+  keyIngredient: Sprouts
+- name: Chholaa Paav
+  keyIngredient: Chole
+- name: Egg Biryaani
+  keyIngredient: Egg
+- name: Omlet
+  keyIngredient: Egg
+- name: Dal Pakan
+  keyIngredient: Chana Dal
+- name: Turi Bassar
+  keyIngredient: Turi
+- name: Idli Sambhar
+  keyIngredient: Idli Batter
+- name: Paneer Shimla
+  keyIngredient: Paneer
+- name: Gavaar aaloo
+  keyIngredient: Gavaar
+- name: Mushroom masala
+  keyIngredient: Mushroom
+- name: Chhola puri
+  keyIngredient: Chole
+- name: Egg Curry
+  keyIngredient: Egg
+- name: Bharva Bhindi
+  keyIngredient: Bhindi
+- name: Uttapam
+  keyIngredient: Idli Batter
+- name: Drumstick aaloo
+  keyIngredient: Drumstick

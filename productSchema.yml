@@ -1,0 +1,16 @@
+type: array
+items:
+  type: object
+  properties:
+    name:
+      type: string
+      description: The name of the product.
+    keyIngredient:
+      type: string
+      description: The key ingredient of the product.
+    category:
+      type: string
+      description: The category of the product.
+  required:
+    - name
+    - keyIngredient
